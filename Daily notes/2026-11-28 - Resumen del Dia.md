@@ -6,6 +6,9 @@ tags: [daily-note, summary, meta-ads, octopus]
 
 # Resumen del Dia - 2026-11-28
 
+> [!success] ✅ Cierre confirmado (actualizado 2026-11-29 vía reporte final)
+> El cierre formal del día confirma el CPL ($4.15 final vs. $4.12 preliminar) y los 17 leads reportados abajo, con drift marginal esperado en gasto ($70.48 final vs. $70.01 preliminar) e impresiones (8,739 vs. 8,658) — sin atribución tardía significativa. Es el **mejor día del período documentado**. Único punto en contra: GT \| Beco cayó a 0 leads pese a mantener el gasto. Ver reporte completo y recomendaciones en [[Reports/2026-11-28 - Reporte Performance]].
+
 > [!warning] Nota sobre la fecha y los datos (mismo desajuste de zona horaria de rutinas anteriores)
 > Esta rutina se ejecutó a las **~05:51 UTC del 28-nov** (≈ 23:51 del 2026-11-27 en `America/Guatemala`, zona horaria de la cuenta `act_2530001557366648`). A esa hora el día local de la cuenta **todavía no cambiaba a 2026-11-28**: `date_preset=today` resolvió a **2026-11-27** (casi final, faltan ~9 minutos de cierre) y `date_preset=yesterday` resolvió a **2026-11-26** (final, ya publicado en [[Reports/2026-11-26 - Reporte Performance]]). Por lo tanto, los datos de "hoy" en esta nota corresponden en realidad al día **2026-11-27** (casi final) y la comparación es contra **2026-11-26** (final). Se mantiene el nombre de archivo `2026-11-28` siguiendo el mismo patrón de rutinas anteriores (fecha del sistema al momento de ejecutarse).
 >
@@ -106,7 +109,7 @@ Se revisaron las 6 campañas lead-gen activas + 2 de evento vía `ads_get_ad_ent
 - [ ] **Confirmar/actuar sobre GT \| Odoo**, que encadena 4 días consecutivos de deterioro de CPL ($5.06→$10.42→$12.25→$12.58) siendo la campaña con mayor gasto de la cuenta.
 - [ ] Seguir investigando la caída sostenida de tráfico (impresiones y clicks a la baja 3 días seguidos) pese a que no hay anomalías ni errores detectados.
 - [ ] Dar seguimiento a si **SLV \| Beco**, pausada por Sebas Tenjo desde el 25-nov (ya 3 días), se reactiva, se reemplaza por una versión nueva, o permanece pausada — y documentar la decisión/razón cuando se conozca.
-- [ ] Confirmar al cierre formal del 2026-11-27 si el CPL ($8.23) y el conteo de leads (8) se mantienen, o si hay atribución tardía — generar `Reports/2026-11-27 - Reporte Performance.md` una vez cierre el día.
+- [x] Confirmar al cierre formal del 2026-11-27 si el CPL ($8.23) y el conteo de leads (8) se mantienen, o si hay atribución tardía — generar `Reports/2026-11-27 - Reporte Performance.md` una vez cierre el día. **Hecho:** cierre final publicado en [[Reports/2026-11-27 - Reporte Performance]] (CPL $8.38, 8 leads).
 - [ ] Seguir trabajando el CTR blendeado (2.00% vs meta 3-4%, retrocediendo) con pruebas A/B de creativo.
 - [ ] Verificar en Ads Manager por qué "Evento: El futuro de la gestión de nómina (Odoo)" sigue sin reportar gasto ni métricas (~19 días) — confirmar `start_time`, presupuesto o calendario.
 - [ ] Pendiente heredado: decidir el futuro de las ~14 campañas históricas pausadas.
@@ -116,6 +119,7 @@ Se revisaron las 6 campañas lead-gen activas + 2 de evento vía `ads_get_ad_ent
 
 ## 🔗 Enlaces
 
+- [[Reports/2026-11-28 - Reporte Performance]] — reporte final y verificado de este día (generado 2026-11-29), confirma CPL $4.15 y 17 leads.
 - [[Reports/2026-11-26 - Reporte Performance]] — reporte final y verificado del día anterior, usado como base de comparación en esta nota.
 - [[Daily notes/2026-11-27 - Resumen del Dia]] — nota del día anterior.
 - Tags: #daily-note #summary #meta-ads #octopus
