@@ -6,6 +6,9 @@ tags: [daily-note, summary, meta-ads, octopus]
 
 # Resumen del Dia - 2026-11-29
 
+> [!success] ✅ Cierre confirmado (actualizado 2026-11-30 vía reporte final)
+> El cierre formal del día confirma el CPL ($7.23 final vs. $7.12 preliminar) y los 14 leads reportados abajo, con drift marginal esperado en gasto ($101.20 final vs. $99.72 preliminar) e impresiones (12,148 vs. 11,996) — sin atribución tardía significativa. El CPL queda levemente sobre la meta ($6-7) y revierte gran parte de la mejora histórica del 28-nov. El retroceso más marcado es SLV \| Odoo, que cae de 4 leads a 0. Ver reporte completo y recomendaciones en [[Reports/2026-11-29 - Reporte Performance]].
+
 > [!warning] Nota sobre la fecha y los datos (mismo desajuste de zona horaria de rutinas anteriores)
 > Esta rutina se ejecutó a las **~05:51 UTC del 29-nov** (≈ 23:51 del 2026-11-28 en `America/Guatemala`, zona horaria de la cuenta `act_2530001557366648`). A esa hora el día local de la cuenta **todavía no cambiaba a 2026-11-29**: `date_preset=today` resolvió a **2026-11-28** (casi final, faltan ~9 minutos de cierre) y `date_preset=yesterday` resolvió a **2026-11-27** (final, ya publicado en [[Reports/2026-11-27 - Reporte Performance]]). Por lo tanto, los datos de "hoy" en esta nota corresponden en realidad al día **2026-11-28** (casi final) y la comparación es contra **2026-11-27** (final). Se mantiene el nombre de archivo `2026-11-29` siguiendo el mismo patrón de rutinas anteriores (fecha del sistema al momento de ejecutarse).
 >

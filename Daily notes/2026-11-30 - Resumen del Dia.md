@@ -100,7 +100,7 @@ Se revisaron las 6 campañas lead-gen activas + 2 de evento vía `ads_get_ad_ent
 
 ## 📋 Proximas Acciones
 
-- [ ] **Confirmar al cierre formal del 2026-11-29 que el CPL ($7.12) y los 14 leads se mantienen** y no hay atribución tardía — generar `Reports/2026-11-29 - Reporte Performance.md` una vez cierre el día.
+- [x] Confirmar al cierre formal del 2026-11-29 si el CPL ($7.12) y el conteo de leads (14) se mantienen, o si hay atribución tardía — generar `Reports/2026-11-29 - Reporte Performance.md` una vez cierre el día. **Hecho:** cierre final publicado en [[Reports/2026-11-29 - Reporte Performance]] (CPL $7.23, 14 leads).
 - [ ] **Investigar por qué SLV \| Odoo cayó de 4 leads a 0** manteniendo el gasto casi igual ($10.22 vs. $7.57) — el retroceso más marcado del día, en una campaña que venía de su mejor resultado histórico.
 - [ ] **Documentar que la mejora de GT \| Odoo del 28-nov fue un pico aislado:** vuelve a CPL $13.48 (3 leads) tras el $4.24 (7 leads) de ayer — evaluar si el gasto ($40.43, el mayor de la cuenta) debería reducirse mientras no se estabilice por debajo de meta.
 - [ ] Dar seguimiento a si el salto de tráfico (+37.3% impresiones, +43.1% clicks) sin aumento proporcional de leads indica fatiga de conversión o cambio en calidad de audiencia, aunque `ads_insights_anomaly_signal` no haya detectado nada aún.
