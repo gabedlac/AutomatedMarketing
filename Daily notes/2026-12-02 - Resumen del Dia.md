@@ -101,7 +101,7 @@ Se revisaron las 6 campañas lead-gen activas + 2 de evento vía `ads_get_ad_ent
 
 ## 📋 Proximas Acciones
 
-- [ ] Confirmar al cierre formal del 2026-12-01 si el CPL ($7.85) y el conteo de leads (12) suben o bajan por atribución tardía — generar `Reports/2026-12-01 - Reporte Performance.md` una vez cierre el día.
+- [x] Confirmar al cierre formal del 2026-12-01 si el CPL ($7.85) y el conteo de leads (12) suben o bajan por atribución tardía — generar `Reports/2026-12-01 - Reporte Performance.md` una vez cierre el día. **Hecho:** cierre final publicado en [[Reports/2026-12-01 - Reporte Performance]] (CPL $7.95, 12 leads).
 - [ ] **Investigar por qué GT \| Beco lleva 2 días consecutivos en cero leads** (de 1 lead hace dos días, a 0 ayer, a 0 hoy) — la única campaña que repite en cero, pese a gasto estable (~$14.80-$19.03) y sin anomalías ni errores detectados.
 - [ ] **Investigar por qué COL \| Odoo cayó de 1 lead a 0** tras ser la campaña de mejor recuperación reciente (llegó a 4 leads el 28-nov) — vigilar si es ruido de subasta o tendencia.
 - [ ] **Confirmar si la recuperación de GT \| Odoo (CPL $5.64, 6 leads) se sostiene** otro día más — tras varios días consecutivos con CPL $13-16, sería la primera vez dentro de meta; evaluar si fue un ajuste real de entrega o una fluctuación de un solo día antes de descartar la idea de reducir presupuesto.
