@@ -6,6 +6,9 @@ tags: [daily-note, summary, meta-ads, octopus]
 
 # Resumen del Dia - 2026-12-02
 
+> [!success] ✅ Cierre confirmado (actualizado 2026-12-03 vía reporte final)
+> El cierre formal del día confirma el CPL ($5.44 final vs. $5.42 preliminar, publicado en [[Daily notes/2026-12-03 - Resumen del Dia]]) y los 6 leads, con drift marginal esperado en gasto ($32.65 final vs. $32.50 preliminar) e impresiones (5,055 vs. 5,024) — sin atribución tardía significativa. El CPL queda dentro de la meta ($6-7) por primera vez en el período documentado, pero como consecuencia de la pausa de GT \| Beco y PY \| Beco y de los recortes de presupuesto ejecutados por Sebas Tenjo (incluyendo GT \| Odoo, -90%), no de una mejora orgánica. Ver reporte completo y recomendaciones en [[Reports/2026-12-02 - Reporte Performance]].
+
 > [!warning] Nota sobre la fecha y los datos (mismo desajuste de zona horaria de rutinas anteriores)
 > Esta rutina se ejecutó a las **~05:52 UTC del 02-dic** (≈ 23:52 del 2026-12-01 en `America/Guatemala`, zona horaria de la cuenta `act_2530001557366648`). A esa hora el día local de la cuenta **todavía no cambiaba a 2026-12-02**: `date_preset=today` resolvió a **2026-12-01** (casi final, faltan ~8 minutos de cierre) y `date_preset=yesterday` resolvió a **2026-11-30** (final, ya publicado en [[Reports/2026-11-30 - Reporte Performance]]). Por lo tanto, los datos de "hoy" en esta nota corresponden en realidad al día **2026-12-01** (casi final) y la comparación es contra **2026-11-30** (final). Se mantiene el nombre de archivo `2026-12-02` siguiendo el mismo patrón de rutinas anteriores (fecha del sistema al momento de ejecutarse).
 >

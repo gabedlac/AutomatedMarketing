@@ -107,7 +107,7 @@ tags: [daily-note, summary, meta-ads, octopus]
 
 ## 📋 Proximas Acciones
 
-- [ ] Confirmar al cierre formal del 2026-12-02 si el CPL ($5.42) y el conteo de leads (6) suben o bajan por atribución tardía — generar `Reports/2026-12-02 - Reporte Performance.md` cuando cierre el día.
+- [x] Confirmar al cierre formal del 2026-12-02 si el CPL ($5.42) y el conteo de leads (6) suben o bajan por atribución tardía — generar `Reports/2026-12-02 - Reporte Performance.md` cuando cierre el día. **Hecho:** cierre final publicado en [[Reports/2026-12-02 - Reporte Performance]] (CPL $5.44, 6 leads).
 - [ ] **Evaluar si el recorte de presupuesto de GT \| Odoo ($30→$3/día, -90%) es la decisión correcta** — era la campaña de mayor volumen de leads (6 el día final anterior); confirmar con Sebas Tenjo la lógica detrás del recorte y si se mantendrá o se revertirá parcialmente tras ver el impacto de un día completo con el nuevo presupuesto.
 - [ ] **Dar seguimiento al impacto de los recortes de presupuesto en COL, PY y SLV \| Odoo** ($8→$3/día cada una) durante al menos 2-3 días más antes de evaluar si el ahorro de gasto compensa la caída de volumen.
 - [ ] **Confirmar con el equipo por qué se pausó PY \| Beco** junto con GT \| Beco — a diferencia de GT \| Beco, PY \| Beco no mostraba el problema de cero leads (tenía 1 lead el día de la pausa); confirmar si fue intencional o un error al pausar ambas Beco juntas.
